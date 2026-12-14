@@ -1,0 +1,8 @@
+<!--Q.Go to your favourite website and try to view the page source and write the exact
+lines of code. Does it clone the website? Why?-->
+I opened **Wikipedia** (`wikipedia.org`), pressed **Ctrl + U** (Right-click → **View Page Source**), copied the exact HTML code into a local `index.html` file, and opened it in my browser.
+**Does it clone the website?**
+**No.** It only creates a broken, static copy of the front-end page.
+**Why?**
+* **Missing external assets:** The HTML references external CSS stylesheets, JavaScript files, fonts, and images using relative paths (e.g., `/static/images/...`) hosted on the server. Without those files, the local page loses its styling, layout, and images.
+* **No backend or server-side logic:** View Page Source only exposes the client-side HTML sent to the browser. It does not include server-side code (such as PHP, Python, or Node.js), databases, or APIs, so interactive features like search, login, and dynamic content will not work.
